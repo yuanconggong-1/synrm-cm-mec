@@ -1,0 +1,18 @@
+# MATLAB temporary and autosave files
+*.asv
+*.m~
+*.mlx~
+*.slxc
+*.mex*
+
+# Operating-system files
+.DS_Store
+Thumbs.db
+
+# Full demo data are distributed through GitHub Release assets.
+data/demo_precomputed_full/*.mat
+data/demo_precomputed_full/*.zip
+data/demo_precomputed_full/*.7z
+data/demo_precomputed_full/*.rar
+!data/demo_precomputed_full/README.md
+
